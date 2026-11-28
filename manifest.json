@@ -1,0 +1,14 @@
+{
+  "name": "CRIS Floating",
+  "version": "0.2.0",
+  "manifest_version": 1,
+  "description": "C.R.I.S. em janela flutuante experimental",
+  "icon": "https://eltopen.github.io/cris-floating/icon.svg",
+  "action": {
+    "title": "CRIS Floating",
+    "icon": "https://eltopen.github.io/cris-floating/icon.svg",
+    "popover": "https://eltopen.github.io/cris-floating/index.html",
+    "width": 280,
+    "height": 220
+  }
+}
