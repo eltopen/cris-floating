@@ -1,0 +1,2 @@
+# CRIS Floating
+Extensão experimental para Owlbear Rodeo. Inspirada em emixiszao/cris-owlbear. Ative GitHub Pages na branch main, pasta / (root). Instale pelo manifest.json. Redimensionamento e movimentação precisam de teste real; reposicionamento via reabertura do popover pode recarregar a ficha. O site CRIS pode bloquear iframe.
