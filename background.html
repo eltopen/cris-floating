@@ -1,0 +1,1 @@
+<!doctype html><meta charset="utf-8"><script type="module">import OBR from 'https://esm.sh/@owlbear-rodeo/sdk@3';OBR.onReady(()=>{OBR.broadcast.onMessage('com.cris.floating/roll',async event=>{const d=event.data;if(!d||typeof d.name!=='string'||typeof d.result!=='string')return;await OBR.notification.show(d.name.slice(0,80)+' • '+d.result.slice(0,180),'INFO')})});</script>
